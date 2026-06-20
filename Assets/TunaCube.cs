@@ -21,7 +21,7 @@ public class TunaCube : MonoBehaviour
         {
             _tunacube[0].transform.position = new Vector3(0, _crandom.get_r(_rnd.Next(2, 4)), 0);
         }
-        if (_timer.ElapsedMilliseconds > 4000)
+        if (_timer.ElapsedMilliseconds > 2000)
         {
             _tunacube[0].GetComponent<Rigidbody>().AddForce(0, -6, 0);
             _timer.Restart();
