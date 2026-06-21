@@ -1,13 +1,11 @@
-using NUnit.Framework.Internal;
 using UnityEngine;
 
 public class Catscr : MonoBehaviour
 {
     AudioSource _mAudioSource;
-    Randomizer _rnd = Randomizer.CreateRandomizer();
     CRandom _crandom = new CRandom();
     int _cnt = 1;
-
+    System.Random _rnd = new System.Random();
 
     void LateUpdate()
     {
@@ -33,8 +31,6 @@ public class Catscr : MonoBehaviour
         }
 
 
-
-
         if (Input.GetKey(KeyCode.W))
         {
             _cat[0].GetComponent<Rigidbody>().AddForce(Vector3.back * 15);
@@ -56,7 +52,7 @@ public class Catscr : MonoBehaviour
             _cat[0].GetComponent<Renderer>().material.color = Color.black;
         }
     }
-    private void OnCollisionEnter(Collision collision)
+    private void OnCollisionStay(Collision collision)
     {
         if (collision.collider.tag == "Tunacube")
         {

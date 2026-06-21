@@ -1,4 +1,3 @@
-using NUnit.Framework.Internal;
 using System.Diagnostics;
 using UnityEngine;
 
@@ -7,11 +6,10 @@ public class StrtCb : MonoBehaviour
     AudioSource _mAudioSource;
     internal float _ic = 0.0f;
     private Renderer _Re1;
-    internal GameObject[] _ga1;
     internal int _index;
     internal int _x = 0;
     Stopwatch _timer = new Stopwatch();
-    Randomizer _rnd = Randomizer.CreateRandomizer();
+
     private void Awake()
     {
         GameObject[] _ga1 = GameObject.FindGameObjectsWithTag("Stcube");
